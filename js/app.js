@@ -69,7 +69,7 @@ days.forEach(d => {
 const rest = document.createElement("div");
 rest.className = "rest";
 rest.id = "rest";
-rest.innerHTML = `<span class="idx">7</span><div><b>Rest: Sunday</b><span>Full rest, or a relaxed walk / yoga / mobility.</span></div>`;
+rest.innerHTML = `<span class="idx">7</span><div><b>Rest: Sunday</b><span>Full rest, or light mobility. Your morning stair walks cover the cardio.</span></div>`;
 host.appendChild(rest);
 
 const nav = document.getElementById("daynav");
